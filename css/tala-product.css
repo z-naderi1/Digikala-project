@@ -1,0 +1,49 @@
+.tala-product-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  margin-top: 30px;
+  .tala-product-row {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+
+    .tala-product-item {
+      text-align: center;
+
+      img {
+        width: 130px;
+        height: 130px;
+        object-fit: cover;
+        border-radius: 8px; 
+        transition: .2s;
+      }
+
+      &:hover img {
+        transform: scale(1.05);
+      }
+
+      .cat-label {
+        font-size: 12px;
+        color: #3f4064;
+        margin-top: 6px;
+        font-family: Yekan;
+        font-weight: bold;
+      }
+    }
+  }
+}
+.title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    h1{
+        font-size: 15px;
+        font-weight: bolde;
+        color: #3f4064;
+    }
+}

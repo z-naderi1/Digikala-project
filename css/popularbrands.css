@@ -1,0 +1,44 @@
+.popularbrands {
+  width: 100%;
+  height: 230px;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  .popularbrands-center {
+    width: 85%;
+    height: 100%;
+    box-sizing: border-box;
+    border-radius: 16px;
+    border: 1px solid #eee;
+
+    .swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 110px;
+      height: 110px;
+    }
+  }
+}
+.popularbrands1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  h3 {
+    font-size: 21px;
+    color: #000000;
+    font-weight: bold;
+  }
+}
